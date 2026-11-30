@@ -21,7 +21,7 @@ Bienvenido al módulo de **Clustering y Minería de Reglas de Asociación** de l
 5. [**04_Reglas_de_Asociacion_Apriori_y_FP_Growth.ipynb**](04_Reglas_de_Asociacion_Apriori_y_FP_Growth.ipynb): Análisis de la canasta de compras, métricas de Soporte, Confianza y Lift.
 
 ### 📝 2. Taller Práctico Evaluativo (*Hands-On*):
-* [**homeworks/03_Clustering_Reglas_Asociacion_Hands_On.ipynb**](homeworks/03_Clustering_Reglas_Asociacion_Hands_On.ipynb): Segmentación de clientes de retail y minería de asociaciones en canastas.
+* [**homeworks/03_Clustering_Reglas_Asociacion_Hands_On.ipynb**](../homeworks/03_Clustering_Reglas_Asociacion_Hands_On.ipynb): Segmentación de clientes de retail y minería de asociaciones en canastas.
 
 ### 🧸 3. Ruta Didáctica: Para Dummies:
 Ubicada en la subcarpeta [`Para Dummies/`](Para%20Dummies/).

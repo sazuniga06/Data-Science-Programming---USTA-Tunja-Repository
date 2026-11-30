@@ -21,7 +21,7 @@ Bienvenido al módulo de **Minería de Datos con Big Data** de la asignatura **M
 5. [**04_Streaming_y_Mineria_en_Tiempo_Real.ipynb**](04_Streaming_y_Mineria_en_Tiempo_Real.ipynb): Structured Streaming, micro-lotes (*micro-batches*), ventanas deslizantes y detección de anomalías en tiempo real.
 
 ### 📝 2. Taller Práctico Evaluativo (*Hands-On*):
-* [**homeworks/07_Big_Data_Mining_Hands_On.ipynb**](homeworks/07_Big_Data_Mining_Hands_On.ipynb): Pipeline de minería distribuida sobre logs masivos de tráfico web.
+* [**homeworks/07_Big_Data_Mining_Hands_On.ipynb**](../homeworks/07_Big_Data_Mining_Hands_On.ipynb): Pipeline de minería distribuida sobre logs masivos de tráfico web.
 
 ### 🧸 3. Ruta Didáctica: Para Dummies:
 Ubicada en la subcarpeta [`Para Dummies/`](Para%20Dummies/).

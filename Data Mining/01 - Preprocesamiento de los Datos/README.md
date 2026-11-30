@@ -21,7 +21,7 @@ Bienvenido al módulo de **Preprocesamiento de los Datos** de la asignatura **Mi
 5. [**04_Reduccion_de_Dimensionalidad_con_PCA.ipynb**](04_Reduccion_de_Dimensionalidad_con_PCA.ipynb): Análisis de Componentes Principales, varianza explicada acumulada y biplot bidimensional.
 
 ### 📝 2. Taller Práctico Evaluativo (*Hands-On*):
-* [**homeworks/01_Preprocesamiento_Hands_On.ipynb**](homeworks/01_Preprocesamiento_Hands_On.ipynb): Pipeline integral con `ColumnTransformer` sobre datos financieros.
+* [**homeworks/01_Preprocesamiento_Hands_On.ipynb**](../homeworks/01_Preprocesamiento_Hands_On.ipynb): Pipeline integral con `ColumnTransformer` sobre datos financieros.
 
 ### 🧸 3. Ruta Didáctica: Para Dummies:
 Ubicada en la subcarpeta [`Para Dummies/`](Para%20Dummies/).

@@ -21,7 +21,7 @@ Bienvenido al módulo de **Máquinas de Soporte Vectorial y Redes Neuronales** d
 5. [**04_Comparativa_SVM_vs_Redes_Neuronales_en_Data_Mining.ipynb**](04_Comparativa_SVM_vs_Redes_Neuronales_en_Data_Mining.ipynb): Confrontación teórica y empírica: optimización convexa vs. no convexa, escalabilidad en $N$ y dimensiones.
 
 ### 📝 2. Taller Práctico Evaluativo (*Hands-On*):
-* [**homeworks/06_SVM_Redes_Neuronales_Hands_On.ipynb**](homeworks/06_SVM_Redes_Neuronales_Hands_On.ipynb): Diagnóstico oncológico y predicción de fallas mecánicas comparando SVM vs. Redes Neuronales.
+* [**homeworks/06_SVM_Redes_Neuronales_Hands_On.ipynb**](../homeworks/06_SVM_Redes_Neuronales_Hands_On.ipynb): Diagnóstico oncológico y predicción de fallas mecánicas comparando SVM vs. Redes Neuronales.
 
 ### 🧸 3. Ruta Didáctica: Para Dummies:
 Ubicada en la subcarpeta [`Para Dummies/`](Para%20Dummies/).

@@ -21,7 +21,7 @@ Bienvenido al módulo de **Clasificación y Regresión** de la asignatura **Mine
 5. [**04_Metricas_de_Evaluacion_en_Clasificacion_y_Regresion.ipynb**](04_Metricas_de_Evaluacion_en_Clasificacion_y_Regresion.ipynb): Matriz de confusión, Sensibilidad, Precisión, F1, ROC-AUC, RMSE, MAE y R².
 
 ### 📝 2. Taller Práctico Evaluativo (*Hands-On*):
-* [**homeworks/02_Clasificacion_Regresion_Hands_On.ipynb**](homeworks/02_Clasificacion_Regresion_Hands_On.ipynb): Comparativa sistemática de clasificadores y regresores sobre riesgo crediticio e inmuebles.
+* [**homeworks/02_Clasificacion_Regresion_Hands_On.ipynb**](../homeworks/02_Clasificacion_Regresion_Hands_On.ipynb): Comparativa sistemática de clasificadores y regresores sobre riesgo crediticio e inmuebles.
 
 ### 🧸 3. Ruta Didáctica: Para Dummies:
 Ubicada en la subcarpeta [`Para Dummies/`](Para%20Dummies/).

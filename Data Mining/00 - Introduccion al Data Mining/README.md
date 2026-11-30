@@ -31,7 +31,7 @@ Constituye la piedra angular entre la ingeniería de datos, el análisis explora
 ---
 
 ### 📝 2. Taller Práctico Evaluativo (*Hands-On*):
-* [**homeworks/00_KDD_CRISP_DM_Hands_On.ipynb**](homeworks/00_KDD_CRISP_DM_Hands_On.ipynb): Auditoría de calidad de datos, limpieza automatizada, mapeo de proyectos de negocio a fases CRISP-DM y pipeline de seudonimización criptográfica.
+* [**homeworks/00_KDD_CRISP_DM_Hands_On.ipynb**](../homeworks/00_KDD_CRISP_DM_Hands_On.ipynb): Auditoría de calidad de datos, limpieza automatizada, mapeo de proyectos de negocio a fases CRISP-DM y pipeline de seudonimización criptográfica.
 
 ---
 

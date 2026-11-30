@@ -21,7 +21,7 @@ Bienvenido al módulo especializado de **Comparación de Árboles de Decisión y
 5. [**04_Guia_de_Seleccion_y_Benchmark_Empirico.ipynb**](04_Guia_de_Seleccion_y_Benchmark_Empirico.ipynb): Matriz de decisión ejecutiva y benchmark empírico sobre conjuntos de datos industriales.
 
 ### 📝 2. Taller Práctico Evaluativo (*Hands-On*):
-* [**homeworks/05_Comparacion_Arboles_Bosques_Hands_On.ipynb**](homeworks/05_Comparacion_Arboles_Bosques_Hands_On.ipynb): Benchmarking experimental riguroso justificando la selección de modelo ante un comité de riesgos.
+* [**homeworks/05_Comparacion_Arboles_Bosques_Hands_On.ipynb**](../homeworks/05_Comparacion_Arboles_Bosques_Hands_On.ipynb): Benchmarking experimental riguroso justificando la selección de modelo ante un comité de riesgos.
 
 ### 🧸 3. Ruta Didáctica: Para Dummies:
 Ubicada en la subcarpeta [`Para Dummies/`](Para%20Dummies/).

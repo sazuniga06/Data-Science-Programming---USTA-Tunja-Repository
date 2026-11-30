@@ -67,15 +67,15 @@ COURSE_DEFINITIONS = [
         "title": "Arquitectura, Calidad y Gestión de Datos",
         "folder": "Adquision gestion y gobernanza de datos",
         "icon": "🗄️",
-        "badge": "En Construcción",
-        "badge_color": "purple",
+        "badge": "Activo / Disponible",
+        "badge_color": "emerald",
         "color": "#a855f7",
         "gradient": "from-purple-500/20 via-indigo-600/10 to-transparent",
         "border_glow": "border-purple-500/40",
-        "description": "Ingeniería de pipelines ETL/ELT, arquitectura de bases de datos relacionales y NoSQL, calidad del dato, catálogos de metadatos y marcos de gobernanza DAMA-DMBOK.",
+        "description": "Adquisición de datos desde múltiples fuentes, contexto y metadatos, gestión y gobierno (DAMA-DMBOK), calidad e integridad, integración ETL/ELT y federación, linaje, contratos de datos y data mesh.",
         "level": "Especialización",
         "semester": "Semestre I",
-        "active": False
+        "active": True
     },
     {
         "id": "privacidad-seguridad",
@@ -83,15 +83,15 @@ COURSE_DEFINITIONS = [
         "title": "Ciberseguridad y Ética en Datos",
         "folder": "Privacidad, Seguridad e Integridad de los datos",
         "icon": "🛡️",
-        "badge": "En Construcción",
-        "badge_color": "cyan",
+        "badge": "Activo / Disponible",
+        "badge_color": "emerald",
         "color": "#06b6d4",
         "gradient": "from-cyan-500/20 via-teal-600/10 to-transparent",
         "border_glow": "border-cyan-500/40",
-        "description": "Ciberseguridad analítica, anonimización y privacidad diferencial, criptografía aplicada a datos en reposo y tránsito, y cumplimiento normativo (Habeas Data / GDPR).",
+        "description": "Ciberseguridad analítica, anonimización y privacidad diferencial, criptografía aplicada a datos en reposo y tránsito, y cumplimiento normativo (Habeas Data, GDPR, HIPAA, CCPA), calidad e integridad, respuesta a incidentes y compartición segura.",
         "level": "Especialización",
         "semester": "Semestre I",
-        "active": False
+        "active": True
     },
     {
         "id": "data-mining",
@@ -641,6 +641,124 @@ MODULES_BIG_DATA = [
     }
 ]
 
+MODULES_PRIVACIDAD = [
+    {
+        "id": "00",
+        "name": "00 - Fundamentos de Privacidad y Regulacion",
+        "title": "Fundamentos de Privacidad y Regulación",
+        "icon": "⚖️",
+        "color": "#0ea5e9",
+        "description": "Tríada CIA, autenticación y autorización, y regulaciones GDPR, HIPAA, CCPA y Habeas Data."
+    },
+    {
+        "id": "01",
+        "name": "01 - Criptografia y Transmision Segura",
+        "title": "Criptografía y Transmisión Segura",
+        "icon": "🔑",
+        "color": "#f59e0b",
+        "description": "Cifrado simétrico y asimétrico, hashing, firmas digitales, TLS, encriptación homomórfica y computación multiparte."
+    },
+    {
+        "id": "02",
+        "name": "02 - Integridad y Calidad de los Datos",
+        "title": "Integridad y Calidad de los Datos",
+        "icon": "🎯",
+        "color": "#10b981",
+        "description": "Exactitud, completitud, oportunidad, integridad, validación, normalización y estandarización."
+    },
+    {
+        "id": "03",
+        "name": "03 - Proteccion de Datos Sensibles",
+        "title": "Protección de Datos Sensibles",
+        "icon": "🎭",
+        "color": "#8b5cf6",
+        "description": "Anonimización, k-anonimato, seudonimización, encriptación de campos y privacidad diferencial."
+    },
+    {
+        "id": "04",
+        "name": "04 - Brechas y Respuesta a Incidentes",
+        "title": "Brechas y Respuesta a Incidentes",
+        "icon": "🚨",
+        "color": "#ef4444",
+        "description": "Monitoreo, logging y auditoría, contención, solución y recuperación, evaluación del riesgo, NIST CSF e ISO 27001."
+    },
+    {
+        "id": "05",
+        "name": "05 - Comparticion Segura y Tendencias",
+        "title": "Compartición Segura y Tendencias",
+        "icon": "🤝",
+        "color": "#ec4899",
+        "description": "APIs seguras, terceros de confianza, aprendizaje federado, blockchain y detección de amenazas con IA."
+    },
+    {
+        "id": "hw",
+        "name": "homeworks",
+        "title": "Talleres Prácticos Evaluativos (Hands-On)",
+        "icon": "📝",
+        "color": "#dc2626",
+        "description": "Un taller por módulo, con edición estándar y Para Dummies: retos con autoverificación y rúbrica."
+    }
+]
+
+MODULES_ADQUISICION = [
+    {
+        "id": "00",
+        "name": "00 - Introduccion a la Adquisicion de Datos",
+        "title": "Introducción a la Adquisición de Datos",
+        "icon": "📥",
+        "color": "#0ea5e9",
+        "description": "Fuentes y formatos, APIs, contrato de entrada, carga idempotente e incremental y procedencia."
+    },
+    {
+        "id": "01",
+        "name": "01 - Contexto y Metadatos de los Datos",
+        "title": "Contexto y Metadatos de los Datos",
+        "icon": "🧩",
+        "color": "#f59e0b",
+        "description": "Unidades, definiciones de negocio, metadatos, diccionario de datos y análisis exploratorio con contexto."
+    },
+    {
+        "id": "02",
+        "name": "02 - Gestion y Gobierno de Datos",
+        "title": "Gestión y Gobierno de Datos",
+        "icon": "🏛️",
+        "color": "#8b5cf6",
+        "description": "Ciclo de vida, almacenamiento, roles, matriz RACI, políticas como código, datos de referencia y madurez."
+    },
+    {
+        "id": "03",
+        "name": "03 - Calidad e Integridad de Datos",
+        "title": "Calidad e Integridad de Datos",
+        "icon": "🎯",
+        "color": "#10b981",
+        "description": "Perfilado, reglas y compuertas de calidad, integridad referencial y limpieza reproducible."
+    },
+    {
+        "id": "04",
+        "name": "04 - Integracion y Federacion de Datos",
+        "title": "Integración y Federación de Datos",
+        "icon": "🔗",
+        "color": "#ef4444",
+        "description": "Mapeo de esquemas, ETL y ELT, registro maestro, federación y virtualización."
+    },
+    {
+        "id": "05",
+        "name": "05 - Temas Avanzados de Gestion y Gobernanza",
+        "title": "Temas Avanzados de Gestión y Gobernanza",
+        "icon": "🛰️",
+        "color": "#ec4899",
+        "description": "Linaje, contratos y observabilidad, captura de cambios, eventos y data mesh."
+    },
+    {
+        "id": "hw",
+        "name": "homeworks",
+        "title": "Talleres Prácticos Evaluativos (Hands-On)",
+        "icon": "📝",
+        "color": "#dc2626",
+        "description": "Un taller por módulo, con edición estándar y Para Dummies: retos con autoverificación y rúbrica."
+    }
+]
+
 MODULES_ESTADISTICA = [
     {
         "id": "00",
@@ -758,6 +876,8 @@ COURSE_MODULE_DEFAULTS = {
     "visual-analytics": MODULES_VISUAL_ANALYTICS,
     "machine-learning": MODULES_ML,
     "big-data": MODULES_BIG_DATA,
+    "privacidad-seguridad": MODULES_PRIVACIDAD,
+    "adquisicion-gobernanza": MODULES_ADQUISICION,
     "estadistica-analisis": MODULES_ESTADISTICA,
     "trabajo-de-grado-1": MODULES_TRABAJO_GRADO_1,
 }
@@ -1129,7 +1249,7 @@ COURSE_EXTRA_VIDEOS = {
     ]
 }
 
-ACRONYMS = {"ia", "ai", "eda", "knn", "pca", "cnf", "dfs", "bfs", "gbfs", "gps", "etl", "csv", "json", "pdf", "sql", "svm", "mlp", "mcar", "mar", "mnar", "ols", "auc", "roc", "cart", "kdd", "crisp-dm", "nlp", "llm", "llms", "genai", "cv", "aws", "s3"}
+ACRONYMS = {"ia", "ai", "eda", "knn", "pca", "cnf", "dfs", "bfs", "gbfs", "gps", "etl", "csv", "json", "pdf", "sql", "svm", "mlp", "mcar", "mar", "mnar", "ols", "auc", "roc", "cart", "kdd", "crisp-dm", "nlp", "llm", "llms", "genai", "cv", "aws", "s3", "cia", "gdpr", "hipaa", "ccpa", "tls", "apis", "etl/elt", "elt", "cdc"}
 LOWERCASE_WORDS = {"de", "la", "el", "los", "las", "en", "y", "del", "al", "para", "por", "con", "un", "una", "unos", "unas", "o", "a", "vs"}
 
 def format_title(filename):

@@ -20,15 +20,16 @@ Este módulo cubre de manera exhaustiva y matemática el **Aprendizaje No Superv
 
 ## 📓 Cuadernos de Clase (Notebooks)
 
-El módulo se compone de **5 cuadernos interactivos estándar** y **5 guías complementarias *Para Dummies***:
+El módulo se compone de **6 cuadernos interactivos estándar** y **6 guías complementarias *Para Dummies***:
 
 | Cuaderno Estándar | Guía Para Dummies | Temáticas Principales |
 |---|---|---|
-| [**00_Introduccion_Clustering_y_Metricas_Distancia.ipynb**](00_Introduccion_Clustering_y_Metricas_Distancia.ipynb) | [**00_Introduccion_Clustering_y_Metricas_Distancia_Dummies.ipynb**](Para%20Dummies/00_Introduccion_Clustering_y_Metricas_Distancia_Dummies.ipynb) | Fundamentos de clustering, aplicaciones industriales (Spotify Daily Mix), distancias métricas (Euclidiana, Manhattan, Coseno) e impacto del escalado. |
-| [**01_KMeans_y_Metodos_Particionales.ipynb**](01_KMeans_y_Metodos_Particionales.ipynb) | [**01_KMeans_y_Metodos_Particionales_Dummies.ipynb**](Para%20Dummies/01_KMeans_y_Metodos_Particionales_Dummies.ipynb) | Algoritmo de Lloyd, convergencia de centroides, inicialización K-Means++, inercia WCSS, fronteras de Voronoi y MiniBatchKMeans. |
-| [**02_Clustering_Jerarquico_Aglomerativo_y_Dendrogramas.ipynb**](02_Clustering_Jerarquico_Aglomerativo_y_Dendrogramas.ipynb) | [**02_Clustering_Jerarquico_Aglomerativo_y_Dendrogramas_Dummies.ipynb**](Para%20Dummies/02_Clustering_Jerarquico_Aglomerativo_y_Dendrogramas_Dummies.ipynb) | Paradigma HAC (Bottom-Up), métodos de enlace (Ward, Complete, Single, Average), matriz de enlace SciPy y dendrogramas jerárquicos. |
-| [**03_DBSCAN_y_Clustering_Basado_en_Densidad.ipynb**](03_DBSCAN_y_Clustering_Basado_en_Densidad.ipynb) | [**03_DBSCAN_y_Clustering_Basado_en_Densidad_Dummies.ipynb**](Para%20Dummies/03_DBSCAN_y_Clustering_Basado_en_Densidad_Dummies.ipynb) | Densidad espacial, puntos núcleo, borde y ruido (-1), gráfico de $k$-distancias para ajuste de $\varepsilon$ y agrupamiento no convexo. |
-| [**04_Validacion_Seleccion_K_y_Benchmark_Comparativo.ipynb**](04_Validacion_Seleccion_K_y_Benchmark_Comparativo.ipynb) | [**04_Validacion_Seleccion_K_y_Benchmark_Comparativo_Dummies.ipynb**](Para%20Dummies/04_Validacion_Seleccion_K_y_Benchmark_Comparativo_Dummies.ipynb) | Coeficiente de Silueta, Davies-Bouldin, Calinski-Harabasz, método del codo, Gap Statistic y gran benchmark comparativo. |
+| [**00_Introduccion_al_Clustering.ipynb**](00_Introduccion_al_Clustering.ipynb) | [**00_Introduccion_al_Clustering_Dummies.ipynb**](Para%20Dummies/00_Introduccion_al_Clustering_Dummies.ipynb) | Aprendizaje no supervisado, qué es el clustering, aplicaciones reales y mapa del módulo. |
+| [**01_Metricas_de_Distancia_y_Estandarizacion.ipynb**](01_Metricas_de_Distancia_y_Estandarizacion.ipynb) | [**01_Metricas_de_Distancia_y_Estandarizacion_Dummies.ipynb**](Para%20Dummies/01_Metricas_de_Distancia_y_Estandarizacion_Dummies.ipynb) | Distancias euclidiana, Manhattan, coseno, Hamming y Levenshtein; efecto de la estandarización. |
+| [**02_KMeans_Clustering.ipynb**](02_KMeans_Clustering.ipynb) | [**02_KMeans_Clustering_Dummies.ipynb**](Para%20Dummies/02_KMeans_Clustering_Dummies.ipynb) | Algoritmo K-Means, clientes de un centro comercial, inicialización de centroides y limitaciones. |
+| [**03_Clustering_Jerarquico_y_Dendrogramas.ipynb**](03_Clustering_Jerarquico_y_Dendrogramas.ipynb) | [**03_Clustering_Jerarquico_y_Dendrogramas_Dummies.ipynb**](Para%20Dummies/03_Clustering_Jerarquico_y_Dendrogramas_Dummies.ipynb) | Enfoque aglomerativo, matriz de enlace con SciPy, dendrogramas y métodos de enlace. |
+| [**04_DBSCAN_Clustering.ipynb**](04_DBSCAN_Clustering.ipynb) | [**04_DBSCAN_Clustering_Dummies.ipynb**](Para%20Dummies/04_DBSCAN_Clustering_Dummies.ipynb) | Puntos núcleo, borde y ruido, selección de `eps` y `min_samples`, formas arbitrarias. |
+| [**05_Evaluacion_Seleccion_K_y_Benchmark.ipynb**](05_Evaluacion_Seleccion_K_y_Benchmark.ipynb) | [**05_Evaluacion_Seleccion_K_y_Benchmark_Dummies.ipynb**](Para%20Dummies/05_Evaluacion_Seleccion_K_y_Benchmark_Dummies.ipynb) | Inercia, silueta, Davies-Bouldin, Calinski-Harabasz, método del codo y comparación de algoritmos. |
 
 > 🛠️ Los notebooks incluyen secciones «🛠️ Práctica» con solución desplegable (`<details>`) para ponerlo a prueba tú mismo.
 

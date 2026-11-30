@@ -21,7 +21,7 @@ Bienvenido al módulo de **Árboles de Decisión y Bosques Aleatorios** de la as
 5. [**04_Bosques_Aleatorios_Random_Forests.ipynb**](04_Bosques_Aleatorios_Random_Forests.ipynb): Subconjunto aleatorio de atributos ($\sqrt{p}$), descorrelación de árboles e importancia de características.
 
 ### 📝 2. Taller Práctico Evaluativo (*Hands-On*):
-* [**homeworks/04_Arboles_Bosques_Hands_On.ipynb**](homeworks/04_Arboles_Bosques_Hands_On.ipynb): Modelado y optimización de abandono (*churn*) de clientes de telecomunicaciones.
+* [**homeworks/04_Arboles_Bosques_Hands_On.ipynb**](../homeworks/04_Arboles_Bosques_Hands_On.ipynb): Modelado y optimización de abandono (*churn*) de clientes de telecomunicaciones.
 
 ### 🧸 3. Ruta Didáctica: Para Dummies:
 Ubicada en la subcarpeta [`Para Dummies/`](Para%20Dummies/).

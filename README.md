@@ -5,16 +5,16 @@
   <h3 style="margin-top: 5px; color: #1e3a8a; font-weight: 600;">Especialización en Ciencia de Datos | Universidad Santo Tomás — Seccional Tunja</h3>
   
   <p style="font-size: 1.05em; color: #475569; max-width: 750px;">
-    Repositorio académico multi-materia de la <b>Especialización en Ciencia de Datos</b>. Contiene el material pedagógico estructurado por asignaturas, 471 cuadernos interactivos (Edición Estándar y Edición Para Dummies), conjuntos de datos reales, biblioteca digital con 172 libros especializados de referencia y video clases en HD.
+    Repositorio académico multi-materia de la <b>Especialización en Ciencia de Datos</b>. Contiene el material pedagógico estructurado por asignaturas, 641 cuadernos interactivos (Edición Estándar y Edición Para Dummies), conjuntos de datos reales, biblioteca digital con 172 libros especializados de referencia y video clases en HD.
   </p>
 
   <p>
     <a href="https://sazuniga06.github.io/Data-Science-Programming---USTA-Tunja-Repository/">
       <img src="https://img.shields.io/badge/🌐%20Portal%20de%20Materias-GitHub%20Pages-0284C7?style=for-the-badge&logo=githubpages&logoColor=white" alt="Virtual Lab Pages" />
     </a>
-    <img src="https://img.shields.io/badge/⚡%20Cuadernos-471%20Notebooks-0ea5e9?style=for-the-badge&logo=jupyter&logoColor=white" alt="471 Notebooks" />
+    <img src="https://img.shields.io/badge/⚡%20Cuadernos-641%20Notebooks-0ea5e9?style=for-the-badge&logo=jupyter&logoColor=white" alt="641 Notebooks" />
     <img src="https://img.shields.io/badge/📚%20Bibliografía-172%20Libros%20Referenciados-10b981?style=for-the-badge&logo=gitbook&logoColor=white" alt="172 Libros" />
-    <img src="https://img.shields.io/badge/💡%20Modo%20Dummies-277%20Adaptados-f59e0b?style=for-the-badge&logo=lightbulb&logoColor=white" alt="Modo Dummies" />
+    <img src="https://img.shields.io/badge/💡%20Modo%20Dummies-313%20Adaptados-f59e0b?style=for-the-badge&logo=lightbulb&logoColor=white" alt="Modo Dummies" />
     <img src="https://img.shields.io/badge/🎬%20YouTube-Video%20Clases-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
     <img src="https://img.shields.io/badge/Python-3.9+-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   </p>
@@ -58,18 +58,20 @@ Reproductor optimizado para máxima compatibilidad con enlaces directos:
 
 ## 📚 Materias del Plan de Estudios de la Especialización
 
-| # | Asignatura / Materia | Semestre | Estado | Directorio en el Repositorio |
-|---|---|---|---|---|
-| **1** | **Programación para Ciencia de Datos** | Semestre I | 🟢 **Activo (156 Cuadernos • 11 Libros)** | [`Data Science programming/`](Data%20Science%20programming/) |
-| **2** | **Estadística, Análisis y Representación de Datos** | Semestre I | 🟢 **Activo (74 Cuadernos • 22 Libros • 8 Talleres)** | [`Estadistica analisis y representacion de datos/`](Estadistica%20analisis%20y%20representacion%20de%20datos/) |
-| **3** | **Adquisición, Gestión y Gobernanza de Datos** | Semestre I | 🚧 *En Construcción* | [`Adquision gestion y gobernanza de datos/`](Adquision%20gestion%20y%20gobernanza%20de%20datos/) |
-| **4** | **Privacidad, Seguridad e Integridad de los Datos** | Semestre I | 🚧 *En Construcción* | [`Privacidad, Seguridad e Integridad de los datos/`](Privacidad,%20Seguridad%20e%20Integridad%20de%20los%20datos/) |
-| **5** | **Data Mining** | Semestre II | 🟢 **Activo (88 Cuadernos • 18 Libros)** | [`Data Mining/`](Data%20Mining/) |
-| **6** | **Machine Learning** | Semestre II | 🟢 **Activo (40 Libros de Referencia)** | [`Machine Learning/`](Machine%20Learning/) |
-| **7** | **Big Data** | Semestre II | 🟢 **Activo (50 Cuadernos • Video Tutorial)** | [`Big Data/`](Big%20Data/) |
-| **8** | **Introducción a la Inteligencia Artificial** | Semestre II | 🟢 **Activo (50 Cuadernos • 32 Libros)** | [`Introduccion a la Inteligencia Artificial/`](Introduccion%20a%20la%20Inteligencia%20Artificial/) |
-| **9** | **Visual Analytics and Critical Thinking** | Semestre II | 🟢 **Activo (50 Cuadernos • 21 Libros)** | [`Visual Analytics and Critical Thinking/`](Visual%20Analytics%20and%20Critical%20Thinking/) |
-| **10** | **Trabajo de Grado 1** | Semestre II | 🟢 **Activo (Cuadernos MLOps • 28 Libros • 5 Guías PDF • 5 Video Tutoriales)** | [`Trabajo de grado 1/`](Trabajo%20de%20grado%201/) |
+| # | Asignatura / Materia | Semestre | Módulos | Cuadernos | Talleres | Libros | Directorio |
+|---|---|---|:---:|:---:|:---:|:---:|---|
+| **1** | **Programación para Ciencia de Datos** | Semestre I | 11 | 156 | 18 | 11 | [`Data Science programming/`](Data%20Science%20programming/README.md) |
+| **2** | **Estadística, Análisis y Representación de Datos** | Semestre I | 8 | 74 | 16 | 22 | [`Estadistica analisis y representacion de datos/`](Estadistica%20analisis%20y%20representacion%20de%20datos/README.md) |
+| **3** | **Adquisición, Gestión y Gobernanza de Datos** | Semestre I | 6 | 36 | 12 | — | [`Adquision gestion y gobernanza de datos/`](Adquision%20gestion%20y%20gobernanza%20de%20datos/README.md) |
+| **4** | **Privacidad, Seguridad e Integridad de los Datos** | Semestre I | 6 | 36 | 12 | — | [`Privacidad, Seguridad e Integridad de los datos/`](Privacidad%2C%20Seguridad%20e%20Integridad%20de%20los%20datos/README.md) |
+| **5** | **Data Mining** | Semestre II | 8 | 88 | 8 | 18 | [`Data Mining/`](Data%20Mining/README.md) |
+| **6** | **Machine Learning** | Semestre II | 10 | 96 | 20 | 40 | [`Machine Learning/`](Machine%20Learning/README.md) |
+| **7** | **Big Data** | Semestre II | 6 | 50 | 12 | — | [`Big Data/`](Big%20Data/README.md) |
+| **8** | **Introducción a la Inteligencia Artificial** | Semestre II | 6 | 50 | 12 | 32 | [`Introduccion a la Inteligencia Artificial/`](Introduccion%20a%20la%20Inteligencia%20Artificial/README.md) |
+| **9** | **Visual Analytics and Critical Thinking** | Semestre II | 8 | 50 | — | 21 | [`Visual Analytics and Critical Thinking/`](Visual%20Analytics%20and%20Critical%20Thinking/README.md) |
+| **10** | **Trabajo de Grado 1** | Semestre II | 4 | 5 | — | 28 | [`Trabajo de grado 1/`](Trabajo%20de%20grado%201/README.md) |
+
+> Las cifras de **cuadernos** incluyen las ediciones estándar y Para Dummies, talleres incluidos. **Trabajo de Grado 1** suma además 5 guías PDF y 5 video tutoriales.
 
 ---
 
@@ -96,6 +98,7 @@ Reproductor optimizado para máxima compatibilidad con enlaces directos:
 | **08** | [**08 - Classification**](Data%20Science%20programming/08%20-%20Classification/README.md) | Modelado cualitativo supervisado, Regresión Logística (Odds Ratio), fronteras de decisión, ROC-AUC, PR-AUC y k-NN con GridSearchCV. | [📖 Guía](Data%20Science%20programming/08%20-%20Classification/README.md) • [📝 Taller](Data%20Science%20programming/homeworks/08_Classification_Hands_On.ipynb) |
 | **09** | [**09 - Decision Trees**](Data%20Science%20programming/09%20-%20Decision%20Trees/README.md) | Modelos de árboles CART, Gini vs Entropía, poda Cost-Complexity, Ensambles: Bagging, Random Forests y Gradient Boosting. | [📖 Guía](Data%20Science%20programming/09%20-%20Decision%20Trees/README.md) • [📝 Taller](Data%20Science%20programming/homeworks/09_Decision_Trees_Hands_On.ipynb) |
 | **10** | [**10 - Clustering**](Data%20Science%20programming/10%20-%20Clustering/README.md) | Agrupamiento no supervisado, métricas de distancia, K-Means, K-Means++, HAC, Dendrogramas, DBSCAN y Silueta. | [📖 Guía](Data%20Science%20programming/10%20-%20Clustering/README.md) • [📝 Taller](Data%20Science%20programming/homeworks/10_Clustering_Hands_On.ipynb) |
+| **11** | [**11 - Polars**](Data%20Science%20programming/11%20-%20Polars/README.md) | Módulo extra: expresiones, agrupaciones, ejecución perezosa y comparación con Pandas. | [📖 Guía](Data%20Science%20programming/11%20-%20Polars/README.md) |
 
 ---
 
@@ -116,7 +119,7 @@ venv\Scripts\activate
 source venv/bin/activate
 
 # 3. Instalar las dependencias principales
-pip install numpy pandas matplotlib seaborn scikit-learn statsmodels jupyterlab fuzzywuzzy python-Levenshtein
+pip install numpy pandas matplotlib seaborn scikit-learn statsmodels jupyterlab fuzzywuzzy python-Levenshtein networkx cryptography
 ```
 
 ---

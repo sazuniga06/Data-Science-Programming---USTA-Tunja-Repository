@@ -546,15 +546,15 @@ export const courseTranslations = {
   'adquisicion-gobernanza': {
     name: 'Data Acquisition, Management and Governance',
     title: 'Data Architecture, Quality and Management',
-    description: 'ETL/ELT pipeline engineering, relational and NoSQL database architecture, data quality, metadata catalogs, and DAMA-DMBOK governance frameworks.',
-    badge: 'Under Construction',
+    description: 'Data acquisition from multiple sources, context and metadata, data management and governance (DAMA-DMBOK), quality and integrity, ETL/ELT integration and federation, lineage, data contracts, and data mesh.',
+    badge: 'Active / Available',
     semester: 'Semester I'
   },
   'privacidad-seguridad': {
     name: 'Data Privacy, Security and Integrity',
     title: 'Data Cybersecurity and Ethics',
-    description: 'Analytical cybersecurity, anonymization and differential privacy, applied cryptography for data at rest and in transit, and regulatory compliance (Habeas Data / GDPR).',
-    badge: 'Under Construction',
+    description: 'Analytical cybersecurity, anonymization and differential privacy, applied cryptography for data at rest and in transit, and regulatory compliance (Habeas Data, GDPR, HIPAA, CCPA), data quality and integrity, incident response, and secure data sharing.',
+    badge: 'Active / Available',
     semester: 'Semester I'
   },
   'data-mining': {
