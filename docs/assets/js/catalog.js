@@ -21349,6 +21349,16 @@ window.VIRTUAL_LAB_CATALOG = {
         },
         {
           "id": "trabajo-de-grado-1_guia_5",
+          "filename": "guia_delta_registry_databricks.pdf",
+          "title": "Guía Práctica: Evaluación, Delta Lake y Registro del Modelo en Databricks (Fases 5 y 6 CRISP-DM)",
+          "module": "🔄 Módulo 04: Metodología CRISP-DM, Calidad y DoE",
+          "size_str": "3.0 MB",
+          "path": "Guias/guia_delta_registry_databricks.pdf",
+          "raw_url": "https://raw.githubusercontent.com/sazuniga06/Data-Science-Programming---USTA-Tunja-Repository/main/Trabajo%20de%20grado%201/Guias/guia_delta_registry_databricks.pdf",
+          "lfs_url": "https://media.githubusercontent.com/media/sazuniga06/Data-Science-Programming---USTA-Tunja-Repository/main/docs/Guias/guia_delta_registry_databricks.pdf"
+        },
+        {
+          "id": "trabajo-de-grado-1_guia_6",
           "filename": "guia_jira_software.pdf",
           "title": "Guía Práctica: Jira Software, Gestión Ágil Scrum/Kanban y Gobernanza de Datos",
           "module": "📋 Gestión Ágil: Jira Software, Scrum y Gobernanza",
@@ -21358,7 +21368,7 @@ window.VIRTUAL_LAB_CATALOG = {
           "lfs_url": "https://media.githubusercontent.com/media/sazuniga06/Data-Science-Programming---USTA-Tunja-Repository/main/docs/Guias/guia_jira_software.pdf"
         },
         {
-          "id": "trabajo-de-grado-1_guia_6",
+          "id": "trabajo-de-grado-1_guia_7",
           "filename": "guia_mlflow_databricks.pdf",
           "title": "Guía Práctica: Diseño de Experimentos y MLflow en Databricks (Fase 4 CRISP-DM)",
           "module": "🔄 Módulo 04: Metodología CRISP-DM, Calidad y DoE",
@@ -21458,6 +21468,21 @@ window.VIRTUAL_LAB_CATALOG = {
           "lfs_url": "",
           "raw_url": "",
           "github_url": "https://youtu.be/q5lweum-1ak"
+        },
+        {
+          "id": "vid_tg1_delta",
+          "filename": "Databricks_Delta_Registry.mp4",
+          "title": "Tutorial Evaluación, Delta Lake y Model Registry: Fases 5 y 6 CRISP-DM en Databricks con Jira",
+          "module": "🔄 Módulo 04: Metodología CRISP-DM, Calidad y DoE",
+          "size_mb": null,
+          "path": "https://youtu.be/e7lqg7igpcI",
+          "youtube_id": "e7lqg7igpcI",
+          "youtube_url": "https://youtu.be/e7lqg7igpcI",
+          "embed_url": "https://www.youtube.com/embed/e7lqg7igpcI",
+          "thumbnail": "https://img.youtube.com/vi/e7lqg7igpcI/hqdefault.jpg",
+          "lfs_url": "",
+          "raw_url": "",
+          "github_url": "https://youtu.be/e7lqg7igpcI"
         }
       ],
       "books": [
@@ -22449,8 +22474,8 @@ window.VIRTUAL_LAB_CATALOG = {
         "total_modules": 4,
         "total_homeworks": 0,
         "total_datasets": 2,
-        "total_guias": 6,
-        "total_videos": 6,
+        "total_guias": 7,
+        "total_videos": 7,
         "total_books": 28
       }
     }
@@ -29436,6 +29461,16 @@ window.VIRTUAL_LAB_CATALOG = {
     },
     {
       "id": "trabajo-de-grado-1_guia_5",
+      "filename": "guia_delta_registry_databricks.pdf",
+      "title": "Guía Práctica: Evaluación, Delta Lake y Registro del Modelo en Databricks (Fases 5 y 6 CRISP-DM)",
+      "module": "🔄 Módulo 04: Metodología CRISP-DM, Calidad y DoE",
+      "size_str": "3.0 MB",
+      "path": "Guias/guia_delta_registry_databricks.pdf",
+      "raw_url": "https://raw.githubusercontent.com/sazuniga06/Data-Science-Programming---USTA-Tunja-Repository/main/Trabajo%20de%20grado%201/Guias/guia_delta_registry_databricks.pdf",
+      "lfs_url": "https://media.githubusercontent.com/media/sazuniga06/Data-Science-Programming---USTA-Tunja-Repository/main/docs/Guias/guia_delta_registry_databricks.pdf"
+    },
+    {
+      "id": "trabajo-de-grado-1_guia_6",
       "filename": "guia_jira_software.pdf",
       "title": "Guía Práctica: Jira Software, Gestión Ágil Scrum/Kanban y Gobernanza de Datos",
       "module": "📋 Gestión Ágil: Jira Software, Scrum y Gobernanza",
@@ -29445,7 +29480,7 @@ window.VIRTUAL_LAB_CATALOG = {
       "lfs_url": "https://media.githubusercontent.com/media/sazuniga06/Data-Science-Programming---USTA-Tunja-Repository/main/docs/Guias/guia_jira_software.pdf"
     },
     {
-      "id": "trabajo-de-grado-1_guia_6",
+      "id": "trabajo-de-grado-1_guia_7",
       "filename": "guia_mlflow_databricks.pdf",
       "title": "Guía Práctica: Diseño de Experimentos y MLflow en Databricks (Fase 4 CRISP-DM)",
       "module": "🔄 Módulo 04: Metodología CRISP-DM, Calidad y DoE",
@@ -36229,6 +36264,21 @@ window.VIRTUAL_LAB_CATALOG = {
       "lfs_url": "",
       "raw_url": "",
       "github_url": "https://youtu.be/q5lweum-1ak"
+    },
+    {
+      "id": "vid_tg1_delta",
+      "filename": "Databricks_Delta_Registry.mp4",
+      "title": "Tutorial Evaluación, Delta Lake y Model Registry: Fases 5 y 6 CRISP-DM en Databricks con Jira",
+      "module": "🔄 Módulo 04: Metodología CRISP-DM, Calidad y DoE",
+      "size_mb": null,
+      "path": "https://youtu.be/e7lqg7igpcI",
+      "youtube_id": "e7lqg7igpcI",
+      "youtube_url": "https://youtu.be/e7lqg7igpcI",
+      "embed_url": "https://www.youtube.com/embed/e7lqg7igpcI",
+      "thumbnail": "https://img.youtube.com/vi/e7lqg7igpcI/hqdefault.jpg",
+      "lfs_url": "",
+      "raw_url": "",
+      "github_url": "https://youtu.be/e7lqg7igpcI"
     }
   ]
 };

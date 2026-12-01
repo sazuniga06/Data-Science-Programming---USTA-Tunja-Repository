@@ -54,6 +54,7 @@ Reproductor optimizado para máxima compatibilidad con enlaces directos:
 - 📋 **Tutorial Jira Software: Creación de Tablero, Scrum/Kanban y Gobernanza (Trabajo de Grado 1)**: [Ver en YouTube](https://www.youtube.com/watch?v=1EgdFLurvxk)
 - 🔄 **Tutorial Databricks y Metodología CRISP-DM: Calidad y QA (Trabajo de Grado 1)**: [Ver en YouTube](https://youtu.be/X1JtylnPmsA)
 - 🧪 **Tutorial Diseño de Experimentos y MLflow: Fase 4 CRISP-DM (Trabajo de Grado 1)**: [Ver en YouTube](https://youtu.be/q5lweum-1ak)
+- 🏁 **Tutorial Evaluación, Delta Lake y Model Registry: Fases 5 y 6 CRISP-DM (Trabajo de Grado 1)**: [Ver en YouTube](https://youtu.be/e7lqg7igpcI)
 
 ---
 

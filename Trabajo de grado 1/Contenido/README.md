@@ -105,3 +105,20 @@
 5. Dictamen estadístico con intervalo de confianza de Wilson sobre los fraudes de prueba.
 6. Exploración de la consola de MLflow: experimentos, gráficos comparativos y detalle de una corrida.
 7. Registro de resultados en Jira y paso de `FRAUD-2` a *Auditoría y QA*.
+
+---
+
+## 🎬 Tutorial Evaluación, Delta Lake y Model Registry: Fases 5 y 6 CRISP-DM en Databricks con Jira
+
+* **Enlace oficial de YouTube:** [https://youtu.be/e7lqg7igpcI](https://youtu.be/e7lqg7igpcI)
+* **Título:** Databricks Delta Registry
+* **Autor / Canal:** Gestor Virtual Ciencia de Datos USTA Tunja
+* **Guía de apoyo:** [`guia_delta_registry_databricks.pdf`](../Guias/guia_delta_registry_databricks.pdf)
+
+### Resumen del contenido:
+1. Importación en Databricks Free Edition del cuaderno `04_CRISP_DM_Evaluacion_Delta_ModelRegistry.py`.
+2. Fase 5: validación cruzada estratificada de cinco pliegues e intervalo de confianza de Wilson.
+3. Comparación del modelo con la regla del rango intercuartílico (IQR) mediante la prueba de McNemar.
+4. Fase 6: tabla Delta con historial de versiones y consulta con Time Travel.
+5. Registro del modelo en Unity Catalog con versión y alias `staging`, y uso del modelo registrado.
+6. Cierre en Jira de `FRAUD-2` y `FRAUD-4` y de los sprints 2 y 5.

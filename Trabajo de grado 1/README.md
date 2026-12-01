@@ -113,6 +113,19 @@ Como parte del material pedagógico del espacio académico, se encuentra disponi
 > 6. Exploración de la consola de MLflow: experimentos, gráficos comparativos y detalle de una corrida.
 > 7. Registro de resultados en Jira y paso de `FRAUD-2` a *Auditoría y QA*.
 
+### 7. Tutorial Evaluación, Delta Lake y Model Registry: Fases 5 y 6 CRISP-DM en Databricks con Jira
+* **Enlace directo:** [Ver en YouTube — Databricks Delta Registry (e7lqg7igpcI)](https://youtu.be/e7lqg7igpcI)
+
+[![Tutorial Evaluación, Delta Lake y Model Registry](https://img.youtube.com/vi/e7lqg7igpcI/hqdefault.jpg)](https://youtu.be/e7lqg7igpcI)
+
+> **Contenido del Tutorial:**
+> 1. Importación en Databricks Free Edition del cuaderno `04_CRISP_DM_Evaluacion_Delta_ModelRegistry.py`.
+> 2. Fase 5: validación cruzada estratificada de cinco pliegues e intervalo de confianza de Wilson.
+> 3. Comparación del modelo con la regla del rango intercuartílico (IQR) mediante la prueba de McNemar.
+> 4. Fase 6: tabla Delta con historial de versiones y consulta con Time Travel.
+> 5. Registro del modelo en Unity Catalog con versión y alias `staging`, y uso del modelo registrado.
+> 6. Cierre en Jira de `FRAUD-2` y `FRAUD-4` y de los sprints 2 y 5.
+
 ---
 
 ## 📚 Estructura de Módulos y Cuadernos Interactivos
@@ -146,7 +159,7 @@ El repositorio organiza el ciclo de vida del proyecto en cuatro módulos prácti
 * **Cuaderno Interactivo DoE y MLflow (Fase 4):** [`04 - Entorno Databricks y Metodologia/03_CRISP_DM_DoE_Modelado_MLflow.ipynb`](./04%20-%20Entorno%20Databricks%20y%20Metodologia/03_CRISP_DM_DoE_Modelado_MLflow.ipynb) • [Script .py](./04%20-%20Entorno%20Databricks%20y%20Metodologia/03_CRISP_DM_DoE_Modelado_MLflow.py)
 * **Dataset Transaccional:** [`04 - Entorno Databricks y Metodologia/transacciones_fraude.csv`](./04%20-%20Entorno%20Databricks%20y%20Metodologia/transacciones_fraude.csv) (4,060 registros bancarios)
 * **Evidencias y Dictámenes Jira:** [`04 - Entorno Databricks y Metodologia/jira_evidencias/`](./04%20-%20Entorno%20Databricks%20y%20Metodologia/jira_evidencias/)
-* **Guías de Apoyo:** [`Guias/guia_crispdm_databricks.pdf`](./Guias/guia_crispdm_databricks.pdf) (2.7 MB) • [`Guias/guia_06_crispdm_databricks.md`](./Guias/guia_06_crispdm_databricks.md) • [`Guias/guia_05_jira_software.md`](./Guias/guia_05_jira_software.md) • [`Guias/guia_mlflow_databricks.pdf`](./Guias/guia_mlflow_databricks.pdf)
+* **Guías de Apoyo:** [`Guias/guia_crispdm_databricks.pdf`](./Guias/guia_crispdm_databricks.pdf) (2.7 MB) • [`Guias/guia_06_crispdm_databricks.md`](./Guias/guia_06_crispdm_databricks.md) • [`Guias/guia_05_jira_software.md`](./Guias/guia_05_jira_software.md) • [`Guias/guia_mlflow_databricks.pdf`](./Guias/guia_mlflow_databricks.pdf) • [`Guias/guia_delta_registry_databricks.pdf`](./Guias/guia_delta_registry_databricks.pdf)
 * **Objetivo:** Entorno de experimentación en Databricks Free Edition, auditoría de calidad con métricas DAMA DMBOK y compuertas CRISP-ML(Q), diseño experimental (DoE) con soporte para clases desbalanceadas mediante SVM RBF, matriz de costos asimétricos, registro de corridas en MLflow y enlace bidireccional a las incidencias de gobernanza ágil en Jira Software (`FRAUD-2` y `FRAUD-3`).
 
 ---
@@ -163,8 +176,9 @@ El espacio académico cuenta con **documentos técnicos oficiales en formato PDF
 | 📋 `guia_jira_software.pdf` | **Guía Práctica: Jira Software, Gestión Ágil Scrum/Kanban y Gobernanza de Datos** | 5.2 MB | Registro en Jira Cloud, espacios Scrum, roles duales DAMA-DMBOK/Scrum, 5 Sprints CRISP-DM, tablero Kanban con límite WIP = 2 y retrospectivas. | [📄 PDF](./Guias/guia_jira_software.pdf) • [📝 MD](./Guias/guia_05_jira_software.md) |
 | 🔄 `guia_crispdm_databricks.pdf` | **Guía Práctica: Databricks y Metodología CRISP-DM (Fases 1 a 3 y Calidad CRISP-ML)** | 2.7 MB | Databricks Free Edition, 6 fases CRISP-DM, compuertas de calidad CRISP-ML(Q), auditoría de 4.060 transacciones y dictamen QA en Jira. | [📄 PDF](./Guias/guia_crispdm_databricks.pdf) • [📝 MD](./Guias/guia_06_crispdm_databricks.md) |
 | 🧪 `guia_mlflow_databricks.pdf` | **Guía Práctica: Diseño de Experimentos y MLflow en Databricks (Fase 4 CRISP-DM)** | 3.8 MB | Historia `FRAUD-2`, diseño de experimentos, SVM RBF, cinco corridas en MLflow, intervalo de Wilson y evidencia en Jira. | [📄 PDF](./Guias/guia_mlflow_databricks.pdf) |
+| 🏁 `guia_delta_registry_databricks.pdf` | **Guía Práctica: Evaluación, Delta Lake y Registro del Modelo en Databricks (Fases 5 y 6 CRISP-DM)** | 3.0 MB | Validación cruzada, prueba de McNemar, tabla Delta y Time Travel, registro en Unity Catalog y cierre de sprints en Jira. | [📄 PDF](./Guias/guia_delta_registry_databricks.pdf) |
 
-> 💡 **Visor Web Integrado:** Las seis guías cuentan con visor PDF interactivo incorporado en la [Plataforma Web del Laboratorio Virtual](https://sazuniga06.github.io/Data-Science-Programming---USTA-Tunja-Repository/), permitiendo lectura en línea, zoom y descarga directa.
+> 💡 **Visor Web Integrado:** Las siete guías cuentan con visor PDF interactivo incorporado en la [Plataforma Web del Laboratorio Virtual](https://sazuniga06.github.io/Data-Science-Programming---USTA-Tunja-Repository/), permitiendo lectura en línea, zoom y descarga directa.
 
 ---
 

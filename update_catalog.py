@@ -909,6 +909,7 @@ KNOWN_TITLES = {
     "guia_jira_software.pdf": "Guía Práctica: Jira Software, Gestión Ágil Scrum/Kanban y Gobernanza de Datos",
     "guia_crispdm_databricks.pdf": "Guía Práctica: Databricks y Metodología CRISP-DM (Fases 1 a 3 y Calidad CRISP-ML)",
     "guia_mlflow_databricks.pdf": "Guía Práctica: Diseño de Experimentos y MLflow en Databricks (Fase 4 CRISP-DM)",
+    "guia_delta_registry_databricks.pdf": "Guía Práctica: Evaluación, Delta Lake y Registro del Modelo en Databricks (Fases 5 y 6 CRISP-DM)",
     "Instalacion_WSL2_y_Docker.mp4": "Instalación y Configuración de WSL2 y Docker",
     "Instalacion WSL2 y Docker.mp4": "Instalación y Configuración de WSL2 y Docker",
     "Instalacion_Power_BI.mp4": "Instalación y Configuración de Power BI",
@@ -1184,6 +1185,21 @@ COURSE_EXTRA_VIDEOS = {
             "lfs_url": "",
             "raw_url": "",
             "github_url": "https://youtu.be/q5lweum-1ak"
+        },
+        {
+            "id": "vid_tg1_delta",
+            "filename": "Databricks_Delta_Registry.mp4",
+            "title": "Tutorial Evaluación, Delta Lake y Model Registry: Fases 5 y 6 CRISP-DM en Databricks con Jira",
+            "module": "🔄 Módulo 04: Metodología CRISP-DM, Calidad y DoE",
+            "size_mb": None,
+            "path": "https://youtu.be/e7lqg7igpcI",
+            "youtube_id": "e7lqg7igpcI",
+            "youtube_url": "https://youtu.be/e7lqg7igpcI",
+            "embed_url": "https://www.youtube.com/embed/e7lqg7igpcI",
+            "thumbnail": "https://img.youtube.com/vi/e7lqg7igpcI/hqdefault.jpg",
+            "lfs_url": "",
+            "raw_url": "",
+            "github_url": "https://youtu.be/e7lqg7igpcI"
         }
     ],
     "Trabajo de grado 1": [
@@ -1276,6 +1292,21 @@ COURSE_EXTRA_VIDEOS = {
             "lfs_url": "",
             "raw_url": "",
             "github_url": "https://youtu.be/q5lweum-1ak"
+        },
+        {
+            "id": "vid_tg1_delta",
+            "filename": "Databricks_Delta_Registry.mp4",
+            "title": "Tutorial Evaluación, Delta Lake y Model Registry: Fases 5 y 6 CRISP-DM en Databricks con Jira",
+            "module": "🔄 Módulo 04: Metodología CRISP-DM, Calidad y DoE",
+            "size_mb": None,
+            "path": "https://youtu.be/e7lqg7igpcI",
+            "youtube_id": "e7lqg7igpcI",
+            "youtube_url": "https://youtu.be/e7lqg7igpcI",
+            "embed_url": "https://www.youtube.com/embed/e7lqg7igpcI",
+            "thumbnail": "https://img.youtube.com/vi/e7lqg7igpcI/hqdefault.jpg",
+            "lfs_url": "",
+            "raw_url": "",
+            "github_url": "https://youtu.be/e7lqg7igpcI"
         }
     ]
 }
@@ -4384,7 +4415,7 @@ def scan_course_guias(course_id, course_folder_name, course_dir):
                 module_name = "🔷 Módulo 03: Azure Databricks"
             elif "jira" in fname_lower or "scrum" in fname_lower:
                 module_name = "📋 Gestión Ágil: Jira Software, Scrum y Gobernanza"
-            elif "crisp" in fname_lower or "mlflow" in fname_lower:
+            elif "crisp" in fname_lower or "mlflow" in fname_lower or "delta_registry" in fname_lower:
                 module_name = "🔄 Módulo 04: Metodología CRISP-DM, Calidad y DoE"
             else:
                 module_name = "🎓 Trabajo de Grado 1"
