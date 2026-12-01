@@ -21159,6 +21159,23 @@ window.VIRTUAL_LAB_CATALOG = {
           "type": "Teoría y Práctica",
           "colab_url": "https://colab.research.google.com/github/sazuniga06/Data-Science-Programming---USTA-Tunja-Repository/blob/main/Trabajo%20de%20grado%201/04%20-%20Entorno%20Databricks%20y%20Metodologia/03_CRISP_DM_DoE_Modelado_MLflow.ipynb",
           "github_url": "https://github.com/sazuniga06/Data-Science-Programming---USTA-Tunja-Repository/blob/main/Trabajo%20de%20grado%201/04%20-%20Entorno%20Databricks%20y%20Metodologia/03_CRISP_DM_DoE_Modelado_MLflow.ipynb"
+        },
+        {
+          "id": "04_04_CRISP_DM_Evaluacion_Delta_ModelRegistry",
+          "course_name": "Trabajo de Grado 1",
+          "course_folder": "Trabajo de grado 1",
+          "module_id": "04",
+          "module_name": "04 - Entorno Databricks y Metodologia",
+          "filename": "04_CRISP_DM_Evaluacion_Delta_ModelRegistry.ipynb",
+          "title": "Evaluación, Delta Lake y Registro del Modelo (Fases 5 y 6) 🔄",
+          "path": "Trabajo de grado 1/04 - Entorno Databricks y Metodologia/04_CRISP_DM_Evaluacion_Delta_ModelRegistry.ipynb",
+          "difficulty": "Intermedio",
+          "is_dummies": false,
+          "is_homework": false,
+          "edition": "Estándar",
+          "type": "Teoría y Práctica",
+          "colab_url": "https://colab.research.google.com/github/sazuniga06/Data-Science-Programming---USTA-Tunja-Repository/blob/main/Trabajo%20de%20grado%201/04%20-%20Entorno%20Databricks%20y%20Metodologia/04_CRISP_DM_Evaluacion_Delta_ModelRegistry.ipynb",
+          "github_url": "https://github.com/sazuniga06/Data-Science-Programming---USTA-Tunja-Repository/blob/main/Trabajo%20de%20grado%201/04%20-%20Entorno%20Databricks%20y%20Metodologia/04_CRISP_DM_Evaluacion_Delta_ModelRegistry.ipynb"
         }
       ],
       "datasets": [
@@ -22468,8 +22485,8 @@ window.VIRTUAL_LAB_CATALOG = {
         }
       ],
       "stats": {
-        "total_notebooks": 5,
-        "total_standard_notebooks": 5,
+        "total_notebooks": 6,
+        "total_standard_notebooks": 6,
         "total_dummies_notebooks": 0,
         "total_modules": 4,
         "total_homeworks": 0,

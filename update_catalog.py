@@ -920,6 +920,7 @@ KNOWN_TITLES = {
     "04_Experimento_ML_Azure_Databricks.ipynb": "Azure Databricks: Clasificación y Regularización SVM",
     "02_CRISP_DM_Auditoria_Calidad_Datos.ipynb": "Auditoría de Calidad de Datos (CRISP-DM Fases 1 a 3 & DAMA)",
     "03_CRISP_DM_DoE_Modelado_MLflow.ipynb": "Diseño de Experimentos (DoE), SVM y MLflow Tracking (Fase 4)",
+    "04_CRISP_DM_Evaluacion_Delta_ModelRegistry.ipynb": "Evaluación, Delta Lake y Registro del Modelo (Fases 5 y 6)",
     "Databricks_Tutorial.mp4": "Tutorial Databricks Community Edition: Despliegue, MLflow y MLOps",
     "Databricks_Free_Edition_final.mp4": "Tutorial Databricks Community Edition: Despliegue, MLflow y MLOps",
     "Databricks_en_AWS.mp4": "Tutorial Databricks en AWS: Data Lakehouse S3, IAM y Despliegue Cloud",

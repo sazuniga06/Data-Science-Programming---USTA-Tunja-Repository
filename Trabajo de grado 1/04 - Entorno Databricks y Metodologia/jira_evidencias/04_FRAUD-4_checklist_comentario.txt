@@ -1,0 +1,10 @@
+CHECKLIST OFICIAL DE CUMPLIMIENTO - HITO G2 (TRABAJO DE GRADO 1):
+• [x] Metodología que articula Scrum + CRISP-DM + CRISP-ML(Q) aplicada en las fases 1 a 6.
+• [x] Roles duales de gobernanza (Data Owner, Data Steward, Data Custodian, Data Consumer) documentados en Atlassian Teams.
+• [x] Muestra real de 4,060 transacciones auditada con las dimensiones DAMA (Hito G1 cumplido).
+• [x] Hipótesis validada: recall 100 % en validación cruzada (60 de 60 fraudes), IC 95 % de Wilson [94.0 %, 100 %].
+• [x] Prueba de McNemar frente a la regla del IQR: 200 falsas alarmas evitadas, p < 0.05.
+• [x] Datos persistidos en una tabla Delta con historial de versiones (Time Travel).
+• [x] Modelo registrado en Unity Catalog (versión 1, alias staging) con firma de entrada y salida.
+• [x] Cuadernos 02, 03 y 04 y guías disponibles para reproducir el trabajo.
+• Cautela: datos muy separables; en producción se requiere monitoreo continuo del modelo.

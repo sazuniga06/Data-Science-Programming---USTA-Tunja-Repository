@@ -1,0 +1,7 @@
+Como: Scrum Master & Data Steward
+Quiero: Auditar completitud, unicidad, atípicos IQR y balance en la muestra de 4,060 transacciones
+Para: Emitir el dictamen formal de calidad y autorizar el paso a la fase de modelado.
+
+Criterios de Aceptación:
+- Script de auditoría en Python documentando nulos, duplicados y outliers.
+- Aprobación de la compuerta de calidad en el tablero Kanban (WIP: 2).

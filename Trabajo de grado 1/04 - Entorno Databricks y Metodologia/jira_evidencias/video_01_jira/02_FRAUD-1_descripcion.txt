@@ -1,0 +1,8 @@
+Como: Product Owner & Data Owner
+Quiero: Gestionar la autorización institucional y seleccionar la muestra real de transacciones bancarias
+Para: Validar la pertinencia empresarial y cumplir el Hito G1 sin utilizar datos sintéticos.
+
+Criterios de Aceptación:
+- Carta de autorización firmada o enlace a repositorio de datos abiertos reales verificado.
+- Acta de constitución del equipo con los 4 roles formalizados en Atlassian Teams.
+- Ficha técnica del proyecto con problema, justificación y objetivos aprobados.

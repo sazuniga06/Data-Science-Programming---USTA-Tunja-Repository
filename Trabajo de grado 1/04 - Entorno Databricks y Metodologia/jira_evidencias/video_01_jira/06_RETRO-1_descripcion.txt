@@ -1,0 +1,4 @@
+CEREMONIA DE RETROSPECTIVA - SPRINT 1:
+- ¿Qué funcionó bien?: Rápida asignación de los 4 roles duales y consecución de la muestra real de 4,060 registros.
+- ¿Qué puede mejorar?: Estandarizar la plantilla del diccionario de datos antes de iniciar la ingesta.
+- Compromiso de mejora para Sprint 2: Configurar las pruebas automatizadas de calidad en Python.

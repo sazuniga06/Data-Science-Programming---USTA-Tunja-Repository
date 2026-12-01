@@ -190,3 +190,6 @@ node_modules/
 **/Libros/*.pdf
 **/Libros/**/*.pdf
 
+
+# Credenciales locales
+aws_config.py

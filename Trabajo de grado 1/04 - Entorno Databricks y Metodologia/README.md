@@ -22,6 +22,19 @@ flowchart LR
 
 ---
 
+## 🎬 Serie de 4 videos tutoriales
+
+| Video | Tema | Video | Guía paso a paso | Guía metodológica | Material |
+| :---: | :--- | :---: | :---: | :---: | :--- |
+| 1 | Jira: Scrum, Kanban y roles de gobernanza | [YouTube](https://youtu.be/1EgdFLurvxk) | [PDF](../Guias/guia_jira_software.pdf) | [Markdown](../Guias/serie_videos/guia_01_jira_scrum_kanban_roles.md) | [textos Jira](./jira_evidencias/video_01_jira/) |
+| 2 | CRISP-DM y auditoría de calidad (fases 1 a 3) | [YouTube](https://youtu.be/X1JtylnPmsA) | [PDF](../Guias/guia_crispdm_databricks.pdf) | [Markdown](../Guias/serie_videos/guia_02_crisp_dm_crisp_mlq_calidad_datos.md) | [cuaderno 02](./02_CRISP_DM_Auditoria_Calidad_Datos.py) · [dictamen FRAUD-3](./jira_evidencias/03_FRAUD-3_dictamen_comentario.txt) |
+| 3 | Diseño de experimentos y MLflow (fase 4) | [YouTube](https://youtu.be/q5lweum-1ak) | [PDF](../Guias/guia_mlflow_databricks.pdf) | [Markdown](../Guias/serie_videos/guia_03_diseno_experimentos_modelado.md) | [cuaderno 03](./03_CRISP_DM_DoE_Modelado_MLflow.py) · [resultados FRAUD-2](./jira_evidencias/02_FRAUD-2_resultados_comentario.txt) |
+| 4 | Evaluación, Delta Lake y Model Registry (fases 5 y 6) | [YouTube](https://youtu.be/e7lqg7igpcI) | [PDF](../Guias/guia_delta_registry_databricks.pdf) | [Markdown](../Guias/serie_videos/guia_04_evaluacion_mvp_mlops_cierre.md) | [cuaderno 04](./04_CRISP_DM_Evaluacion_Delta_ModelRegistry.py) · [cierre FRAUD-2](./jira_evidencias/03_FRAUD-2_cierre_comentario.txt) · [lista FRAUD-4](./jira_evidencias/04_FRAUD-4_checklist_comentario.txt) |
+
+Orden de uso: crear el proyecto `FRAUD` en Jira (video 1); importar en Databricks `transacciones_fraude.csv` una sola vez, en la misma carpeta de los cuadernos 02, 03 y 04; y cerrar `FRAUD-2` y `FRAUD-4` (video 4).
+
+---
+
 ## 📁 Estructura del Módulo
 
 | Archivo / Carpeta | Tipo | Descripción |
@@ -30,6 +43,8 @@ flowchart LR
 | [`02_CRISP_DM_Auditoria_Calidad_Datos.ipynb`](./02_CRISP_DM_Auditoria_Calidad_Datos.ipynb) | Jupyter Notebook | Versión interactiva para JupyterLab, VS Code o visualización directa en GitHub. |
 | [`03_CRISP_DM_DoE_Modelado_MLflow.py`](./03_CRISP_DM_DoE_Modelado_MLflow.py) | Databricks Source | Cuaderno de modelado experimental con SVM RBF, balanceo de clases, barrido de $C$ y MLflow Tracking. |
 | [`03_CRISP_DM_DoE_Modelado_MLflow.ipynb`](./03_CRISP_DM_DoE_Modelado_MLflow.ipynb) | Jupyter Notebook | Versión interactiva para ejecución local o en la nube con fallback inteligente para experimentos MLflow. |
+| [`04_CRISP_DM_Evaluacion_Delta_ModelRegistry.py`](./04_CRISP_DM_Evaluacion_Delta_ModelRegistry.py) | Databricks Source | Validación cruzada, prueba de McNemar, tabla Delta y registro del modelo en Unity Catalog (fases 5 y 6). |
+| [`04_CRISP_DM_Evaluacion_Delta_ModelRegistry.ipynb`](./04_CRISP_DM_Evaluacion_Delta_ModelRegistry.ipynb) | Jupyter Notebook | Versión para lectura en GitHub; las celdas con Spark y Unity Catalog requieren Databricks. |
 | [`transacciones_fraude.csv`](./transacciones_fraude.csv) | Dataset CSV | Muestra real de 4,060 transacciones bancarias (60 fraudes confirmados, 1.48% prevalencia). |
 | [`jira_evidencias/`](./jira_evidencias/) | Carpeta | Dictámenes estructurados listos para registrar en las incidencias del tablero Jira Software. |
 | ├── [`03_FRAUD-3_dictamen_comentario.txt`](./jira_evidencias/03_FRAUD-3_dictamen_comentario.txt) | Texto plano | Dictamen oficial del Data Steward para la compuerta de calidad de datos (Hito G1 en FRAUD-3). |
@@ -43,7 +58,7 @@ flowchart LR
 - **Marco Normativo:** Estándar **DAMA DMBOK** y compuertas de calidad **CRISP-ML(Q)**.
 - **Dimensión Completitud:** $100.0\%$ (cero valores nulos en el esquema transaccional).
 - **Dimensión Unicidad:** $100.0\%$ (cero duplicados sintéticos o repetidos).
-- **Dimensión Consistencia (Método IQR):** Límite superior de corte $Q_3 + 1.5 \times IQR = \$2,228.38$. Se detectan 260 transacciones atípicas ($6.40\%$).
+- **Dimensión Consistencia (Método IQR):** Límite superior de corte $Q_3 + 1.5 \times IQR = \$374,523.21$. Se detectan 260 transacciones atípicas ($6.40\%$).
   > **Dictamen Data Steward:** Las transacciones atípicas **no se eliminan** porque contienen los 60 fraudes confirmados ($100\%$ de los eventos de interés). Removerlas destruiría la señal predictiva.
 - **Prevalencia del Target:** Desbalance severo de $1.48\%$ ($4,000$ operaciones legítimas frente a $60$ fraudulentas, proporción 1:66).
 
@@ -87,5 +102,5 @@ flowchart LR
 - [Guía Metodológica 05: Jira Software](../Guias/guia_05_jira_software.md)
 - [Guía Metodológica 06: Databricks y CRISP-DM](../Guias/guia_06_crispdm_databricks.md)
 - [Video Tutorial: Creación de Tablero en Jira](https://www.youtube.com/watch?v=1EgdFLurvxk)
-- [Video Tutorial: Databricks CRISP-DM y DoE](https://youtu.com/X1JtylnPmsA)
+- [Video Tutorial: Databricks CRISP-DM y DoE](https://youtu.be/X1JtylnPmsA)
 

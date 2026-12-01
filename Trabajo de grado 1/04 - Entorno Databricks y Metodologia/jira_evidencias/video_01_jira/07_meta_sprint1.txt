@@ -1,0 +1,1 @@
+Formalizar los 4 roles duales de gobernanza, validar la necesidad del negocio y cumplir el Hito G1 de acceso a datos reales.

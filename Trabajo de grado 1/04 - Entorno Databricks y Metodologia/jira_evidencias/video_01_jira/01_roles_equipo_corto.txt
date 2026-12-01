@@ -1,0 +1,1 @@
+ROLES DUALES TG1: 1) Product Owner / Data Owner: Santiago Zuñiga. 2) Scrum Master / Data Steward: [Integrante 2]. 3) Ing. de Datos / Data Custodian: [Integrante 3]. 4) Analítica / Data Consumer: Santiago Zuñiga.

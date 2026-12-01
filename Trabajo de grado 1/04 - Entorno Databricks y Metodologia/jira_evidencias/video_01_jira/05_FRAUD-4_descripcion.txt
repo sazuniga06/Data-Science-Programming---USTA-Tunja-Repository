@@ -1,0 +1,3 @@
+Como: Equipo de Trabajo de Grado y Product Owner
+Quiero: Integrar el anteproyecto formal bajo normas institucionales y registrar el modelo en producción
+Para: Obtener la aprobación del Hito G2 y habilitar la transición a Trabajo de Grado 2.

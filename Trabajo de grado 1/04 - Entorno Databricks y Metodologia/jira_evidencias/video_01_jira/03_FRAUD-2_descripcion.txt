@@ -1,0 +1,8 @@
+Como: Equipo de Desarrollo - Analítica (Data Consumer)
+Quiero: Formular las hipótesis nula (H0) y alternativa (H1) con variables independientes y dependientes
+Para: Establecer un marco de contraste riguroso con métricas sensibles al costo financiero.
+
+Criterios de Aceptación:
+- Formulación matemática de H0 y H1 con nivel de significancia α = 0.05.
+- Definición de matriz de costos: $1,200 USD por falso negativo vs $15 USD por falso positivo.
+- Plan de partición temporal estratificada (80% train / 20% test).

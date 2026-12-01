@@ -1,0 +1,4 @@
+REVISIÓN DEL DATA STEWARD - FRAUD-2:
+• Protocolo experimental verificado: hipótesis H0/H1, matriz de costos y partición estratificada 80/20 documentados.
+• Resultados registrados en MLflow (5 corridas) y dictamen del Data Consumer revisado.
+• Veredicto: APROBADA. La historia pasa a Listo.
