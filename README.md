@@ -53,6 +53,7 @@ Reproductor optimizado para máxima compatibilidad con enlaces directos:
 - 🔷 **Tutorial Azure Databricks: Aprovisionamiento Cloud, SVM y MLflow Tracking (Trabajo de Grado 1)**: [Ver en YouTube](https://youtu.be/5hjciCQzjQM)
 - 📋 **Tutorial Jira Software: Creación de Tablero, Scrum/Kanban y Gobernanza (Trabajo de Grado 1)**: [Ver en YouTube](https://www.youtube.com/watch?v=1EgdFLurvxk)
 - 🔄 **Tutorial Databricks y Metodología CRISP-DM: Calidad y QA (Trabajo de Grado 1)**: [Ver en YouTube](https://youtu.be/X1JtylnPmsA)
+- 🧪 **Tutorial Diseño de Experimentos y MLflow: Fase 4 CRISP-DM (Trabajo de Grado 1)**: [Ver en YouTube](https://youtu.be/q5lweum-1ak)
 
 ---
 
@@ -71,7 +72,7 @@ Reproductor optimizado para máxima compatibilidad con enlaces directos:
 | **9** | **Visual Analytics and Critical Thinking** | Semestre II | 8 | 50 | — | 21 | [`Visual Analytics and Critical Thinking/`](Visual%20Analytics%20and%20Critical%20Thinking/README.md) |
 | **10** | **Trabajo de Grado 1** | Semestre II | 4 | 5 | — | 28 | [`Trabajo de grado 1/`](Trabajo%20de%20grado%201/README.md) |
 
-> Las cifras de **cuadernos** incluyen las ediciones estándar y Para Dummies, talleres incluidos. **Trabajo de Grado 1** suma además 5 guías PDF y 5 video tutoriales.
+> Las cifras de **cuadernos** incluyen las ediciones estándar y Para Dummies, talleres incluidos. **Trabajo de Grado 1** suma además 6 guías PDF y 6 video tutoriales.
 
 ---
 

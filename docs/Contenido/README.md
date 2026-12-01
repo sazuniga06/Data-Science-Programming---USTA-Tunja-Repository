@@ -87,3 +87,21 @@
 5. Ejecución de la **Compuerta 2.2 (Consistencia IQR)**: detección e interpretación de atípicos en montos financieros.
 6. Ejecución de la **Compuerta 2.3 (Desbalance de Clases)**: cuantificación de la asimetría de fraude (~1.8%) y criterios para modelado.
 7. Transición en Jira de la tarea `FRAUD-3` al estado *Listo* con dictamen técnico formal registrado por el Data Steward.
+
+---
+
+## 🎬 Tutorial Diseño de Experimentos y MLflow: Fase 4 CRISP-DM en Databricks con Jira
+
+* **Enlace oficial de YouTube:** [https://youtu.be/q5lweum-1ak](https://youtu.be/q5lweum-1ak)
+* **Título:** Databricks MLflow
+* **Autor / Canal:** Gestor Virtual Ciencia de Datos USTA Tunja
+* **Guía de apoyo:** [`guia_mlflow_databricks.pdf`](../Guias/guia_mlflow_databricks.pdf)
+
+### Resumen del contenido:
+1. Apertura de la historia `FRAUD-2` (protocolo experimental e hipótesis) en el tablero del Sprint 2 en Jira.
+2. Importación en Databricks Free Edition del cuaderno `03_CRISP_DM_DoE_Modelado_MLflow.py`.
+3. Diseño del experimento: factores ($C$ y `class_weight`), respuestas, controles, hipótesis y partición estratificada 80/20.
+4. Cinco corridas de un SVM RBF con parámetros, métricas, costo financiero y modelo registrados en MLflow.
+5. Dictamen estadístico con intervalo de confianza de Wilson sobre los fraudes de prueba.
+6. Exploración de la consola de MLflow: experimentos, gráficos comparativos y detalle de una corrida.
+7. Registro de resultados en Jira y paso de `FRAUD-2` a *Auditoría y QA*.

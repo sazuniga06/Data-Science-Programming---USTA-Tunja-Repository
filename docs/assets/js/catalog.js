@@ -21356,6 +21356,16 @@ window.VIRTUAL_LAB_CATALOG = {
           "path": "Guias/guia_jira_software.pdf",
           "raw_url": "https://raw.githubusercontent.com/sazuniga06/Data-Science-Programming---USTA-Tunja-Repository/main/Trabajo%20de%20grado%201/Guias/guia_jira_software.pdf",
           "lfs_url": "https://media.githubusercontent.com/media/sazuniga06/Data-Science-Programming---USTA-Tunja-Repository/main/docs/Guias/guia_jira_software.pdf"
+        },
+        {
+          "id": "trabajo-de-grado-1_guia_6",
+          "filename": "guia_mlflow_databricks.pdf",
+          "title": "Guía Práctica: Diseño de Experimentos y MLflow en Databricks (Fase 4 CRISP-DM)",
+          "module": "🔄 Módulo 04: Metodología CRISP-DM, Calidad y DoE",
+          "size_str": "3.8 MB",
+          "path": "Guias/guia_mlflow_databricks.pdf",
+          "raw_url": "https://raw.githubusercontent.com/sazuniga06/Data-Science-Programming---USTA-Tunja-Repository/main/Trabajo%20de%20grado%201/Guias/guia_mlflow_databricks.pdf",
+          "lfs_url": "https://media.githubusercontent.com/media/sazuniga06/Data-Science-Programming---USTA-Tunja-Repository/main/docs/Guias/guia_mlflow_databricks.pdf"
         }
       ],
       "videos": [
@@ -21433,6 +21443,21 @@ window.VIRTUAL_LAB_CATALOG = {
           "lfs_url": "",
           "raw_url": "",
           "github_url": "https://youtu.be/X1JtylnPmsA"
+        },
+        {
+          "id": "vid_tg1_mlflow",
+          "filename": "Databricks_MLflow.mp4",
+          "title": "Tutorial Diseño de Experimentos y MLflow: Fase 4 CRISP-DM en Databricks con Jira",
+          "module": "🔄 Módulo 04: Metodología CRISP-DM, Calidad y DoE",
+          "size_mb": null,
+          "path": "https://youtu.be/q5lweum-1ak",
+          "youtube_id": "q5lweum-1ak",
+          "youtube_url": "https://youtu.be/q5lweum-1ak",
+          "embed_url": "https://www.youtube.com/embed/q5lweum-1ak",
+          "thumbnail": "https://img.youtube.com/vi/q5lweum-1ak/hqdefault.jpg",
+          "lfs_url": "",
+          "raw_url": "",
+          "github_url": "https://youtu.be/q5lweum-1ak"
         }
       ],
       "books": [
@@ -22424,8 +22449,8 @@ window.VIRTUAL_LAB_CATALOG = {
         "total_modules": 4,
         "total_homeworks": 0,
         "total_datasets": 2,
-        "total_guias": 5,
-        "total_videos": 5,
+        "total_guias": 6,
+        "total_videos": 6,
         "total_books": 28
       }
     }
@@ -29418,6 +29443,16 @@ window.VIRTUAL_LAB_CATALOG = {
       "path": "Guias/guia_jira_software.pdf",
       "raw_url": "https://raw.githubusercontent.com/sazuniga06/Data-Science-Programming---USTA-Tunja-Repository/main/Trabajo%20de%20grado%201/Guias/guia_jira_software.pdf",
       "lfs_url": "https://media.githubusercontent.com/media/sazuniga06/Data-Science-Programming---USTA-Tunja-Repository/main/docs/Guias/guia_jira_software.pdf"
+    },
+    {
+      "id": "trabajo-de-grado-1_guia_6",
+      "filename": "guia_mlflow_databricks.pdf",
+      "title": "Guía Práctica: Diseño de Experimentos y MLflow en Databricks (Fase 4 CRISP-DM)",
+      "module": "🔄 Módulo 04: Metodología CRISP-DM, Calidad y DoE",
+      "size_str": "3.8 MB",
+      "path": "Guias/guia_mlflow_databricks.pdf",
+      "raw_url": "https://raw.githubusercontent.com/sazuniga06/Data-Science-Programming---USTA-Tunja-Repository/main/Trabajo%20de%20grado%201/Guias/guia_mlflow_databricks.pdf",
+      "lfs_url": "https://media.githubusercontent.com/media/sazuniga06/Data-Science-Programming---USTA-Tunja-Repository/main/docs/Guias/guia_mlflow_databricks.pdf"
     }
   ],
   "books": [
@@ -36179,6 +36214,21 @@ window.VIRTUAL_LAB_CATALOG = {
       "lfs_url": "",
       "raw_url": "",
       "github_url": "https://youtu.be/X1JtylnPmsA"
+    },
+    {
+      "id": "vid_tg1_mlflow",
+      "filename": "Databricks_MLflow.mp4",
+      "title": "Tutorial Diseño de Experimentos y MLflow: Fase 4 CRISP-DM en Databricks con Jira",
+      "module": "🔄 Módulo 04: Metodología CRISP-DM, Calidad y DoE",
+      "size_mb": null,
+      "path": "https://youtu.be/q5lweum-1ak",
+      "youtube_id": "q5lweum-1ak",
+      "youtube_url": "https://youtu.be/q5lweum-1ak",
+      "embed_url": "https://www.youtube.com/embed/q5lweum-1ak",
+      "thumbnail": "https://img.youtube.com/vi/q5lweum-1ak/hqdefault.jpg",
+      "lfs_url": "",
+      "raw_url": "",
+      "github_url": "https://youtu.be/q5lweum-1ak"
     }
   ]
 };
